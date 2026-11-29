@@ -264,7 +264,7 @@ fn standalone_abbreviated(language: Language) -> &'static [&'static str; 12] {
 }
 
 /// Month data shared by yearless captions and full sort dates. Keep the ICU pattern/number
-/// formatter, but do not link its all-locale Gregorian month-name database for these thirteen tables.
+/// formatter, but do not link its all-locale Gregorian month-name database for the shipped languages.
 fn month_names(language: Language, width: MonthWidth) -> (&'static [&'static str; 12], &'static str) {
     match (language, width) {
         (Language::En | Language::Pseudo, MonthWidth::Medium) => (&EN_MEDIUM, " "),
@@ -521,6 +521,15 @@ const NL_LONG: [&str; 12] = [
     "januari", "februari", "maart", "april", "mei", "juni", "juli", "augustus", "september",
     "oktober", "november", "december",
 ];
+
+/// CLDR `sq` format months: lower case, abbreviated without dots ("12 mar", "12 mars").
+const SQ_MEDIUM: [&str; 12] =
+    ["jan", "shk", "mar", "pri", "maj", "qer", "korr", "gush", "sht", "tet", "nën", "dhj"];
+const SQ_LONG: [&str; 12] = [
+    "janar", "shkurt", "mars", "prill", "maj", "qershor", "korrik", "gusht", "shtator", "tetor",
+    "nëntor", "dhjetor",
+];
+
 /// **The word for a place in a list** (`place` counts from 1: first, second, ... tenth), from the
 /// catalog's `ordinal.*` keys, so each language writes its own positional forms. Past tenth the
 /// catalog's `ordinal.other` ("number 11") states the figure instead: a language that has an
@@ -541,13 +550,6 @@ pub fn ordinal(place: usize) -> String {
         n => msg::ordinal_other(i64::try_from(n).unwrap_or(i64::MAX)),
     }
 }
-/// CLDR `sq` format months: lower case, abbreviated without dots ("12 mar", "12 mars").
-const SQ_MEDIUM: [&str; 12] =
-    ["jan", "shk", "mar", "pri", "maj", "qer", "korr", "gush", "sht", "tet", "nën", "dhj"];
-const SQ_LONG: [&str; 12] = [
-    "janar", "shkurt", "mars", "prill", "maj", "qershor", "korrik", "gusht", "shtator", "tetor",
-    "nëntor", "dhjetor",
-];
 /// Reject control bytes and invalid tags before they can become HTTP headers. POSIX suffixes
 /// are only used at this input boundary; callers retain canonical BCP-47 tags.
 pub fn normalize(s: &str) -> Option<String> {

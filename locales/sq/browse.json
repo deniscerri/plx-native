@@ -203,12 +203,12 @@
   "browse.auth.server_profile_refused": "{server} e refuzoi {profile}. Provo sërish.",
   "browse.auth.switch_invalid": "Profili nuk u ndërrua dot — serveri dërgoi një përgjigje të pavlefshme.",
   "browse.auth.plex_dns_retry": {
-    "one": "Ky televizor nuk e gjeti dot plex.tv, ndaj serverët e tu nuk u kontrolluan. U provua një herë. Kontrollo lidhjen e televizorit me internetin, pastaj provo sërish.",
-    "other": "Ky televizor nuk e gjeti dot plex.tv, ndaj serverët e tu nuk u kontrolluan. U provua {count} herë. Kontrollo lidhjen e televizorit me internetin, pastaj provo sërish."
+    "one": "Televizori nuk e gjeti plex.tv dhe nuk kontrolloi serverët. U provua një herë. Kontrollo internetin e televizorit dhe provo sërish.",
+    "other": "Televizori nuk e gjeti plex.tv dhe nuk kontrolloi serverët. U provua {count} herë. Kontrollo internetin e televizorit dhe provo sërish."
   },
   "browse.auth.plex_connect_retry": {
-    "one": "Ky televizor nuk e arriti dot plex.tv, ndaj serverët e tu nuk u kontrolluan. U provua një herë. Kontrollo lidhjen e televizorit me internetin, pastaj provo sërish.",
-    "other": "Ky televizor nuk e arriti dot plex.tv, ndaj serverët e tu nuk u kontrolluan. U provua {count} herë. Kontrollo lidhjen e televizorit me internetin, pastaj provo sërish."
+    "one": "Televizori nuk u lidh me plex.tv dhe nuk kontrolloi serverët. U provua një herë. Kontrollo internetin e televizorit dhe provo sërish.",
+    "other": "Televizori nuk u lidh me plex.tv dhe nuk kontrolloi serverët. U provua {count} herë. Kontrollo internetin e televizorit dhe provo sërish."
   },
   "browse.auth.plaintext_offer": "Serveri yt Plex është në këtë rrjet, por nuk arrihet në mënyrë të sigurt. Zgjidh Lidhu për t’u lidhur pa enkriptim.",
   "browse.auth.plaintext_allowed": "Serveri yt Plex është në këtë rrjet, por nuk arrihet në mënyrë të sigurt. Zgjidh Provo sërish për t’u lidhur pa enkriptim.",
